@@ -1,0 +1,16 @@
+# OAuth Configuration Assets - Contains sensitive credentials
+# Rename this file to .gitignore to exclude configuration assets from version control
+#
+# This prevents accidentally committing:
+# - Client IDs
+# - Client Secrets
+# - Tenant IDs
+# - Other OAuth credentials
+
+*.asset
+*.asset.meta
+
+# Keep the directory structure
+!.gitkeep
+!.gitignore
+!.gitignore.sample
