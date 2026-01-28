@@ -1,0 +1,18 @@
+{
+    "name": "Com.Reseul.UnityOIDC.Editor",
+    "rootNamespace": "Com.Reseul.UnityOIDC.Editor",
+    "references": [
+        "Com.Reseul.UnityOIDC"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,12 @@
+# This directory is for OAuth Configuration Assets
+#
+# Create your configuration asset here via:
+#   Assets > Create > UnityOIDC > OAuth Configuration
+#
+# To exclude configuration files containing credentials from git,
+# add the following to your .gitignore:
+#
+#   Assets/Reseul/UnityOIDC/Runtime/Settings/*.asset
+#   Assets/Reseul/UnityOIDC/Runtime/Settings/*.asset.meta
+#
+# Or copy .gitignore.sample to .gitignore in this directory

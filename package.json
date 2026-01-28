@@ -1,0 +1,21 @@
+{
+    "name": "com.reseul.oidc.unity",
+    "version": "1.0.0",
+    "displayName": "Open ID Connect For Unity",
+    "description": "Open ID Connect For Unity is a comprehensive package that enables easy implementation of OAuth 2.0 authentication flows in Unity applications. It is specifically optimized for Microsoft Azure Active Directory (Entra ID) integration and provides PKCE security features with a cross-platform WebView system.",
+    "unity": "6000.0",
+    "unityRelease": "16f1",
+    "license": "BSL-1.0",
+    "type": "library",
+    "dependencies": {},
+   "author": {
+     "name": "Reseul"
+   },
+   "samples": [
+       {
+           "displayName": "Open ID Connect For Unity Sample",
+           "description": "This is a sample that Open ID Connect For Unity can be used.",
+           "path": "Samples~/OIDCForUnity"
+       }
+   ]
+  }
